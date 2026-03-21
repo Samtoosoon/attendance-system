@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+opencv-python
+insightface
+onnxruntime
+scikit-learn
+pandas
+numpy
+joblib
+pillow
